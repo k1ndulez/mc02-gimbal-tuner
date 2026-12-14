@@ -1,0 +1,6 @@
+{
+  "name": "MC02 云台串口调参上位机",
+  "description": "基于 WebSerial API 与 TUNING_PROTOCOL v1 的 MC02 双轴视觉云台实时调参、50Hz 波形示波与指令诊断上位机。",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
